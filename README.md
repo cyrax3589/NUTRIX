@@ -1,7 +1,7 @@
 <table border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td width="110" valign="middle" align="center">
-      <img src="assets/nutrix_logo.png" alt="NUTRIX Logo" width="95" />
+      <img src="https://github.com/user-attachments/assets/c99ddc69-13eb-4bba-a6ec-30c165e2bf8d" alt="NUTRIX Logo" width="95" />
     </td>
     <td valign="middle">
       <h1>NUTRIX</h1>

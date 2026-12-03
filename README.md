@@ -75,7 +75,7 @@
 <h2>System Architecture</h2>
 
 <p align="center">
-  <img src="assets/diagrams/system_architecture.png" alt="NUTRIX System Architecture" width="90%" />
+  <img src="https://github.com/user-attachments/assets/adc21ca3-a35a-4f86-b11a-c1ef77809059" alt="NUTRIX System Architecture" width="90%" />
 </p>
 
 <hr />

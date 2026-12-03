@@ -1,7 +1,7 @@
 <table border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td width="115" valign="middle" align="center">
-      <img src="https://github.com/user-attachments/assets/6eb86343-1c67-417c-a1d4-2ac581ba0e64" alt="NUTRIX Logo" width="100" />
+      <img src="https://github.com/user-attachments/assets/c7786d29-6fbc-4a02-8c47-0f988d6f349b" alt="NUTRIX Logo" width="100" />
     </td>
     <td valign="middle">
       <img src="https://github.com/user-attachments/assets/0e8f3560-c27e-46b2-b032-f37dfd6fa62f" alt="NUTRIX" height="48" />

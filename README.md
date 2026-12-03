@@ -5,7 +5,7 @@
     </td>
     <td valign="middle">
       <img src="https://github.com/user-attachments/assets/0e8f3560-c27e-46b2-b032-f37dfd6fa62f" alt="NUTRIX" height="48" />
-      <p><strong>AIoT-Powered Precision Soil Intelligence &amp; Agronomic Decision Engine</strong></p>
+      <p><strong>Nutrient Monitoring &amp; Intelligence Exchange System for AIoT-Based Soil Analysis</strong></p>
       <p>
         <img src="https://img.shields.io/badge/Edge-ESP32%20%7C%20C%2B%2B-0277BD?style=flat-square" alt="Edge" />
         <img src="https://img.shields.io/badge/Backend-FastAPI%20%7C%20Python-00695C?style=flat-square" alt="Backend" />

@@ -255,7 +255,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
     <tr>
       <td><strong>Debabrata Kuiry</strong></td>
       <td align="center">
-        <a href="https://github.com/cyrax3589" target="_blank"><img src="assets/github.png" alt="GitHub" width="22" height="22" /></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank"><img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" /></a>
+        <a href="https://github.com/cyrax3589" target="_blank"><img src="assets/github.png" alt="GitHub" width="22" height="22" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/debabrata-kuiry/" target="_blank"><img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" /></a>
       </td>
     </tr>
     <tr>

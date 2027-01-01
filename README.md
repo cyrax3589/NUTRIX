@@ -255,7 +255,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
     <tr>
       <td><strong>Debabrata Kuiry</strong></td>
       <td align="center">
-        <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+        <a href="https://github.com/cyrax3589" target="_blank">
           <img src="assets/github.png" alt="GitHub" width="22" height="22" />
         </a>
         &nbsp;&nbsp;
@@ -267,11 +267,11 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
     <tr>
       <td><strong>Anagha P Kulkarni</strong></td>
       <td align="center">
-        <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+        <a href="https://github.com/Anu-253" target="_blank">
           <img src="assets/github.png" alt="GitHub" width="22" height="22" />
         </a>
         &nbsp;&nbsp;
-        <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+        <a href="https://www.linkedin.com/in/anaghapkulkarni/" target="_blank">
           <img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" />
         </a>
       </td>
@@ -279,11 +279,11 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
     <tr>
       <td><strong>B Chiru Vaibhav</strong></td>
       <td align="center">
-        <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+        <a href="https://github.com/Vaibhav5012" target="_blank">
           <img src="assets/github.png" alt="GitHub" width="22" height="22" />
         </a>
         &nbsp;&nbsp;
-        <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+        <a href="https://www.linkedin.com/in/bchiruvaibhav/" target="_blank">
           <img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" />
         </a>
       </td>

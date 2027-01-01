@@ -258,7 +258,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
         <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
           <img src="assets/github.png" alt="GitHub" width="22" height="22" />
         </a>
-        &nbsp;&nbsp;
+        
         <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
           <img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" />
         </a>
@@ -270,7 +270,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
         <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
           <img src="assets/github.png" alt="GitHub" width="22" height="22" />
         </a>
-        &nbsp;&nbsp;
+        
         <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
           <img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" />
         </a>
@@ -282,7 +282,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
         <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
           <img src="assets/github.png" alt="GitHub" width="22" height="22" />
         </a>
-        &nbsp;&nbsp;
+        
         <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
           <img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" />
         </a>

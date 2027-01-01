@@ -203,7 +203,7 @@
   <table>
     <tr>
       <td align="center" width="50%">
-        <img src="assets/screenshots/hardware_setup.png" alt="ESP32 Hardware Node" width="100%" />
+        <img src="assets/hardware_setup.png" alt="ESP32 Hardware Node" width="100%" />
         <br />
         <sub><strong>ESP32 Sensing Node</strong></sub>
       </td>

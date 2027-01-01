@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner_preview.png" alt="NUTRIX Platform Overview" width="100%" />
+  <img src="https://github.com/user-attachments/assets/163fc1b1-cf98-4a3e-a2ea-adeee3c899de" alt="NUTRIX Platform Overview" width="100%" />
 </p>
 
 <hr />

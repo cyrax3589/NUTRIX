@@ -256,7 +256,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
       <td><strong>Debabrata Kuiry</strong></td>
       <td align="center">
         <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
-          <img src="https://www.flaticon.com/free-icon/github_2111432" alt="GitHub" width="22" height="22" />
+          <img href="https://www.flaticon.com/free-icon/github_2111432" alt="GitHub" width="22" height="22" />
         </a>
         &nbsp;&nbsp;
         <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">

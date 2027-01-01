@@ -179,17 +179,17 @@
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="assets/screenshots/app_dashboard.png" alt="Live Dashboard" width="100%" />
+        <img src="assets/app_dashboard.png" alt="Live Dashboard" width="100%" />
         <br />
         <sub><strong>Live Telemetry Dashboard</strong></sub>
       </td>
       <td align="center" width="33%">
-        <img src="assets/screenshots/app_recommendations.png" alt="AI Recommendations" width="100%" />
+        <img src="assets/app_recommendations.png" alt="AI Recommendations" width="100%" />
         <br />
         <sub><strong>Crop &amp; Fertilizer Advisory</strong></sub>
       </td>
       <td align="center" width="33%">
-        <img src="assets/screenshots/app_history.png" alt="Analytics & History" width="100%" />
+        <img src="assets/app_history.png" alt="Analytics & History" width="100%" />
         <br />
         <sub><strong>Historical Trends &amp; Reports</strong></sub>
       </td>
@@ -208,7 +208,7 @@
         <sub><strong>ESP32 Sensing Node</strong></sub>
       </td>
       <td align="center" width="50%">
-        <img src="assets/screenshots/serial_monitor.png" alt="Telemetry Logs" width="100%" />
+        <img src="assets/serial_monitor.jpeg" alt="Telemetry Logs" width="100%" />
         <br />
         <sub><strong>Live HTTPS Telemetry &amp; Atlas Persistence</strong></sub>
       </td>

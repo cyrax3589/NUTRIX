@@ -268,11 +268,11 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
       <td><strong>Anagha P Kulkarni</strong></td>
       <td align="center">
         <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
-          <img src="assets/icons/github.png" alt="GitHub" width="22" height="22" />
+          <img src="assets/github.png" alt="GitHub" width="22" height="22" />
         </a>
         &nbsp;&nbsp;
         <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-          <img src="assets/icons/linkedin.png" alt="LinkedIn" width="22" height="22" />
+          <img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" />
         </a>
       </td>
     </tr>
@@ -280,11 +280,11 @@ uvicorn main:app --host 0.0.0.0 --port 8000</code></pre>
       <td><strong>B Chiru Vaibhav</strong></td>
       <td align="center">
         <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
-          <img src="assets/icons/github.png" alt="GitHub" width="22" height="22" />
+          <img src="assets/github.png" alt="GitHub" width="22" height="22" />
         </a>
         &nbsp;&nbsp;
         <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-          <img src="assets/icons/linkedin.png" alt="LinkedIn" width="22" height="22" />
+          <img src="assets/linkedin.png" alt="LinkedIn" width="22" height="22" />
         </a>
       </td>
     </tr>
